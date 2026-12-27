@@ -1,0 +1,10 @@
+{
+  "id": "github-cross-repos-pr-tracker",
+  "name": "GitHub Cross-Repo PR Tracker",
+  "version": "0.1.0",
+  "minAppVersion": "1.11.4",
+  "description": "Track GitHub pull requests across repositories, coordinate cross-repo PR bundles, and monitor CI and watched-reviewer approvals.",
+  "author": "kumalee",
+  "authorUrl": "https://github.com/kumalee",
+  "isDesktopOnly": true
+}

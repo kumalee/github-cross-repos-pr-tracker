@@ -1,0 +1,33 @@
+{
+  "name": "github-cross-repos-pr-tracker",
+  "version": "0.1.0",
+  "description": "Obsidian plugin to track GitHub pull requests across repositories, coordinate cross-repo PR bundles, and monitor CI and watched-reviewer approvals.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "typecheck": "tsc -noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "obsidian",
+    "github",
+    "pull-requests",
+    "pr-tracker"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-obsidianmd": "^0.6.0",
+    "globals": "^17.15.1",
+    "obsidian": "latest",
+    "typescript": "^5.8.0",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^3.0.0"
+  }
+}
